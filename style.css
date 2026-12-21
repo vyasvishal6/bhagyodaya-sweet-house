@@ -1,13 +1,14 @@
 :root {
-  --bg-page: #FAF8F9;
-  --bg-alt: #F3EEF0;
+  --bg-page: #FFFFFF;
+  --bg-alt: #F7FAF8;
   --surface: #FFFFFF;
-  --text-primary: #26262A;
-  --text-muted: #66666E;
-  --accent: #B85A6B;
-  --accent-hover: #9C4656;
-  --switcher-bg: #1F1F23;
-  --border-light: #EAE5E7;
+  --text-primary: #1E1E1E;
+  --text-muted: #4F5B55;
+  --accent: #0E4D3A;
+  --accent-hover: #093628;
+  --gold: #D4942A;
+  --switcher-bg: #093628;
+  --border-light: #DCE6E0;
 }
 
 * {
@@ -25,7 +26,7 @@ body {
 
 h1, h2, h3 {
   font-family: 'Georgia', 'Times New Roman', serif;
-  color: var(--text-primary);
+  color: var(--accent);
   line-height: 1.25;
 }
 
@@ -38,7 +39,7 @@ h1, h2, h3 {
 /* Switcher Bar */
 .switcher-bar {
   background-color: var(--switcher-bg);
-  color: #EAE8E9;
+  color: #F7FAF8;
   font-size: 0.875rem;
   padding: 10px 24px;
 }
@@ -56,7 +57,7 @@ h1, h2, h3 {
 .switcher-label {
   font-weight: 600;
   letter-spacing: 0.03em;
-  color: #C9C6C8;
+  color: #DCE6E0;
 }
 
 .switcher-links {
@@ -66,7 +67,7 @@ h1, h2, h3 {
 }
 
 .switcher-link {
-  color: #EAE8E9;
+  color: #F7FAF8;
   text-decoration: none;
   padding: 4px 14px;
   border-radius: 6px;
@@ -74,13 +75,15 @@ h1, h2, h3 {
 }
 
 .switcher-link:hover {
-  background-color: rgba(255, 255, 255, 0.1);
+  background-color: rgba(212, 148, 42, 0.22);
+  color: #FFFFFF;
 }
 
 .switcher-link.active {
   background-color: var(--accent);
   color: #FFFFFF;
   font-weight: 600;
+  border-bottom: 3px solid var(--gold);
 }
 
 /* Header */
@@ -100,7 +103,7 @@ h1, h2, h3 {
 
 .brand h1 {
   font-size: 1.85rem;
-  color: var(--text-primary);
+  color: var(--accent);
 }
 
 .subtitle {
@@ -129,7 +132,7 @@ h1, h2, h3 {
 .hero {
   padding: 88px 0;
   text-align: center;
-  background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-page) 100%);
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-alt) 100%);
   border-bottom: 1px solid var(--border-light);
 }
 
@@ -207,8 +210,8 @@ h1, h2, h3 {
 
 .card {
   background-color: var(--surface);
-  border: 1px solid #EAE5E7;
-  border-top: 3px solid #B85A6B;
+  border: 1px solid var(--border-light);
+  border-top: 3px solid var(--gold);
   border-radius: 48px 48px 14px 14px;
   padding: 36px 28px 32px;
   transition: border-color 0.2s ease, transform 0.2s ease;
@@ -216,7 +219,7 @@ h1, h2, h3 {
 
 .card:hover {
   transform: translateY(-2px);
-  border-color: #D8CED2;
+  border-color: var(--gold);
   border-top-color: var(--accent);
 }
 
@@ -246,7 +249,7 @@ h1, h2, h3 {
 .visit-card {
   background-color: var(--surface);
   border: 1px solid var(--border-light);
-  border-top: 3px solid var(--accent);
+  border-top: 3px solid var(--gold);
   border-radius: 14px;
   padding: 36px;
   display: grid;
@@ -267,7 +270,7 @@ h1, h2, h3 {
 /* Footer */
 .site-footer {
   background-color: var(--switcher-bg);
-  color: #DCD9DA;
+  color: #DCE6E0;
   text-align: center;
   padding: 30px 0;
   font-size: 0.92rem;
@@ -284,7 +287,7 @@ h1, h2, h3 {
 }
 
 .footer-link:hover {
-  color: #E2A8B3;
+  color: var(--gold);
 }
 
 @media (max-width: 640px) {
